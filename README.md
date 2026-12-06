@@ -2,7 +2,7 @@
   <img src="TeamCode\src\main\java\org\firstinspires\ftc\teamcode\assets\swervologo.jpg" alt="SWERVO 26256 Logo" width="240" height="auto">
 </p>
 
-# 🦾 SWERVO Team 26256 — 2026-2027 Season Codebase
+# 🦾 SWERVO Team 26256 - 2026-2027 Season Codebase
 
 <p align="left">
   <img src="https://img.shields.io/badge/Platform-FTC%20SDK%20v10.x-blue?style=for-the-badge&logo=android" alt="Platform">
